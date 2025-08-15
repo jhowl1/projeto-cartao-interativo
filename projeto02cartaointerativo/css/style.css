@@ -1,0 +1,15 @@
+/** 1. reset css e estilos globais*/
+:root {
+    --cor-fundo:#f0f0f0;
+    --cor--branco: #ffffff;
+    --cor--texto-primario: #1c1e21;
+    --cor-texto-secundario: #606770;
+    --cor-borda: #dcdfe3;
+    --cor-acento: #007bff;
+
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
